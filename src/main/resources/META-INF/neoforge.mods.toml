@@ -1,0 +1,23 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "creativeworld"
+version = "${file.jarVersion}"
+displayName = "Creative World (Server Only)"
+description = "/tele create -> flat creative world with empty inventory, /exit -> back to survival with items restored."
+
+[[dependencies.creativeworld]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "SERVER"
+
+[[dependencies.creativeworld]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "SERVER"
